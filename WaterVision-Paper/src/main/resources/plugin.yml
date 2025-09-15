@@ -1,0 +1,7 @@
+name: WaterVision-Paper
+version: '1.0.0'
+main: srmast3r.waterVisionPaper.WaterVisionPaper
+api-version: '1.21.1'
+commands:
+
+  videopaper:
